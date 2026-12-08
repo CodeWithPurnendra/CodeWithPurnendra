@@ -31,7 +31,7 @@ I build full-stack web apps from the database to the interface. I like projects 
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🏥 [**clinic-booking-mvp**](https://github.com/CodeWithPurnendra/clinic-booking-mvp) | Clinic appointment booking with a patient view, a reception dashboard, and role-based staff accounts. Double bookings are blocked by the database. | Next.js · TypeScript · Prisma · Tailwind |
+| 🏥 [**clinic-booking-mvp**](https://alnoor-clinic.vercel.app) | Clinic appointment booking with a patient view, a reception dashboard, and role-based staff accounts. Double bookings are blocked by the database. | Next.js · TypeScript · Prisma · Tailwind |
 | 🍳 [**Pantry-Pins**](https://github.com/CodeWithPurnendra/Pantry-Pins) | An ingredient-based recipe board. Tell it what's in your kitchen and it shows what you can cook. | Next.js · TypeScript · Tailwind · TheMealDB |
 | 🍽️ [**SAVORE**](https://savore-kitchen.vercel.app)| A modern full-stack fine-dining restaurant web app. | React · Node.js · Express · PostgreSQL · GSAP |
 | 🛍️ [**Veyora**](https://veyora-store.vercel.app) | An e-commerce website with a modern interface. | React · Tailwind CSS |
