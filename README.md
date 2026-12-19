@@ -1,105 +1,174 @@
-<div align="center">
+# ✦ Purnendra Kumar
 
-# Purnendra Kumar 👋
+### Full-Stack Developer | UI/UX Designer
 
-### Full-Stack Web Developer &bull; UI Designer
+*Designing interfaces. Engineering experiences. Building ideas into reality.*
 
-I build end-to-end web applications with **React**, **Next.js**, **TypeScript**, **Node.js**, and **PostgreSQL**—focused on clean database rules, role-based access, and responsive interfaces.
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://codewithpurnendra.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodeWithPurnendra)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/purnendra-kumar-nishad-b4b8743a6/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:purnendranishad5@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-codewithpurnendra.vercel.app-0F766E?style=for-the-badge&logo=vercel&logoColor=white)](https://codewithpurnendra.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Purnendra_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/purnendra-kumar-nishad-b4b8743a6/)
-[![Email](https://img.shields.io/badge/Email-purnendranishad5@gmail.com-1E293B?style=for-the-badge&logo=gmail&logoColor=F87171)](mailto:purnendranishad5@gmail.com)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=14B8A6&width=600&lines=Full-Stack+Web+Developer;React+%7C+Next.js+%7C+TypeScript;Building+Real-World+Applications;Turning+Creative+Ideas+Into+Code)
 
-</div>
+![Profile Views](https://komarev.com/ghpvc/?username=CodeWithPurnendra&style=flat-square&color=0F766E&label=PROFILE+VIEWS)
+![Followers](https://img.shields.io/github/followers/CodeWithPurnendra?style=flat-square&color=0F766E&label=FOLLOWERS)
 
 ---
 
-## 👨‍💻 About Me
+## 👋 About Me
 
-I enjoy building practical web products from relational data models up to the UI. My work centers on real business logic—preventing double bookings at the database layer, designing role-specific dashboards, and planning layouts in Figma before coding.
+Hey, I'm **Purnendra** — a developer who loves turning ideas into functional, beautiful, and meaningful digital products.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+I work across frontend and backend development, combining modern technologies, thoughtful UI/UX, and practical application architecture.
 
-### 🔨 What I'm Working On
-- **clinic-booking-mvp** — Migrating persistence to PostgreSQL for production deployment
-- **Pantry-Pins** — Adding user accounts and personal recipe collections
-- **Design-to-Code** — Prototyping screens and component states in Figma first
+I enjoy more than just writing code. I love understanding how applications work behind the scenes, designing their interfaces, structuring databases, and connecting everything into a complete experience.
 
-    </td>
-    <td width="50%" valign="top">
+**My philosophy:** Build with purpose. Design with intention. Keep improving.
 
-### ⚡ Quick Snapshot
-- **Location:** India
-- **Core Stack:** React &bull; Next.js &bull; TypeScript &bull; Node.js &bull; PostgreSQL
-- **Availability:** Open to freelance web projects &amp; MVPs
-- **Strengths:** Booking flows, dashboards, REST APIs, motion UI
-
-    </td>
-  </tr>
-</table>
+- 🌍 **Location:** India
+- 💻 **Focus:** Full-Stack Web Development
+- 🎨 **Interests:** UI/UX Design & Creative Development
+- ⚡ **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- 🔧 **Backend:** Node.js, Express.js, PostgreSQL
+- 🎯 **Currently:** Building real-world applications and improving my engineering skills.
+- 🤝 **Open to:** Freelance projects and collaborations.
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | What It Does | Stack | Demo |
-| :--- | :--- | :--- | :---: |
-| 🏥 **clinic-booking-mvp** | Appointment booking system with a patient flow, reception desk view, and role-based staff accounts—with database-level protection against double bookings. | `Next.js` `TypeScript` `Prisma` `Tailwind` | [Visit ↗](https://alnoor-clinic.vercel.app) |
-| 🍳 **Pantry-Pins** | Ingredient-based recipe board that suggests dishes based on what you already have in your kitchen. | `Next.js` `TypeScript` `Tailwind` `TheMealDB` | [Visit ↗](https://pantry-pins.vercel.app) |
-| 🍽️ **SAVORE** | Full-stack fine-dining restaurant web app with table reservations, menu browsing, and smooth GSAP animations. | `React` `Node.js` `Express` `PostgreSQL` `GSAP` | [Visit ↗](https://savore-kitchen.vercel.app) |
-| 🛍️ **Veyora** | Modern e-commerce storefront with a clean, responsive shopping interface. | `React` `Tailwind CSS` | [Visit ↗](https://veyora-store.vercel.app) |
-| 🧑‍💼 **My-Portfolio-App** | Personal developer portfolio featuring animated sections and a PostgreSQL-backed setup. | `React` `Tailwind CSS` `GSAP` `PostgreSQL` | [Visit ↗](https://codewithpurnendra.vercel.app) |
+Here are six projects currently featured on my GitHub profile.
 
-<details>
-<summary><b>🔍 Click to expand architecture notes on selected builds</b></summary>
-<br/>
+### 👨‍💻 01. My-Portfolio-App
 
-- **clinic-booking-mvp:** Separates patient booking from reception and staff permissions while enforcing booking integrity at the database layer rather than relying on frontend checks alone.
-- **SAVORE:** Connects a React + GSAP frontend to a Node.js / Express + PostgreSQL backend to handle reservations and full-stack flows end to end.
-- **Pantry-Pins:** Built with Next.js and TypeScript around ingredient filtering, with user accounts on the roadmap.
+My personal developer portfolio, showcasing my work, technical skills, and creative development approach.
 
-</details>
+**Technologies:** `React` `Tailwind CSS` `GSAP` `PostgreSQL`
+
+[🌐 Live Website](https://codewithpurnendra.vercel.app) · [📂 Source Code](https://github.com/CodeWithPurnendra/My-Portfolio-App)
+
+### 🍽️ 02. SAVORE
+
+A modern full-stack fine-dining restaurant web application built with an elegant interface and restaurant-focused functionality.
+
+**Technologies:** `React` `Node.js` `Express` `PostgreSQL` `GSAP`
+
+[🌐 Live Website](https://savore-kitchen.vercel.app) · [📂 Source Code](https://github.com/CodeWithPurnendra/SAVORE)
+
+### 🏥 03. clinic-booking-mvp
+
+A full-stack clinic appointment booking application featuring a mobile-friendly patient experience and reception dashboard.
+
+**Technologies:** `Next.js` `TypeScript` `Prisma` `Tailwind CSS`
+
+[🌐 Live Website](https://alnoor-clinic.vercel.app) · [📂 Source Code](https://github.com/CodeWithPurnendra/clinic-booking-mvp)
+
+### 🛍️ 04. Veyora
+
+An e-commerce website built with React, Tailwind CSS, and modern web technologies, focusing on a clean shopping experience.
+
+**Technologies:** `React` `Tailwind CSS` `JavaScript`
+
+[🌐 Live Website](https://veyora-store.vercel.app) · [📂 Source Code](https://github.com/CodeWithPurnendra/Veyora)
+
+### 🍳 05. Pantry-Pins
+
+An ingredient-based recipe board that helps users discover dishes using ingredients they already have in their kitchen.
+
+**Technologies:** `Next.js` `TypeScript` `Tailwind CSS` `TheMealDB`
+
+[🌐 Live Website](https://pantry-pins.vercel.app) · [📂 Source Code](https://github.com/CodeWithPurnendra/Pantry-Pins)
+
+### 🧠 06. mindvault
+
+A personal knowledge dashboard designed to organize notes into collections such as Biology, Physics, and Programming.
+
+**Technologies:** `Next.js` `TypeScript` `Tailwind CSS`
+
+[📂 Source Code](https://github.com/CodeWithPurnendra/mindvault)
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend & Motion
-![React](https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![GSAP](https://img.shields.io/badge/GSAP-0F172A?style=for-the-badge&logo=greensock&logoColor=88CE02)
+### Frontend Development
 
-### Backend & Databases
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express-0F172A?style=for-the-badge&logo=express&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-0F172A?style=for-the-badge&logo=prisma&logoColor=2DD4BF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=60A5FA)
-![SQLite](https://img.shields.io/badge/SQLite-0F172A?style=for-the-badge&logo=sqlite&logoColor=38BDF8)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Tools & Deployment
-![Git](https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-0F172A?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
-![Figma](https://img.shields.io/badge/Figma-0F172A?style=for-the-badge&logo=figma&logoColor=F24E1E)
-![Vercel](https://img.shields.io/badge/Vercel-0F172A?style=for-the-badge&logo=vercel&logoColor=white)
+### Backend & Database
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Design & Development Tools
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### Animation & Creative Development
+
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 ---
 
-## 📬 Let's Connect
+## 📊 GitHub Statistics
 
-Have a freelance project, custom web app idea, or dashboard build in mind? Reach out anytime:
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CodeWithPurnendra&show_icons=true&hide=rank&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9)
 
-- 📧 **Email:** [purnendranishad5@gmail.com](mailto:purnendranishad5@gmail.com)
-- 💼 **LinkedIn:** [Purnendra Kumar Nishad](https://www.linkedin.com/in/purnendra-kumar-nishad-b4b8743a6/)
-- 🌐 **Portfolio:** [codewithpurnendra.vercel.app](https://codewithpurnendra.vercel.app)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithPurnendra&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=CodeWithPurnendra&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6)
+
+---
+
+## 🎯 What I'm Working Towards
+
+- Building production-ready full-stack applications.
+- Improving backend architecture and database design.
+- Mastering Next.js and TypeScript.
+- Creating beautiful, accessible, responsive interfaces.
+- Exploring advanced animations and interactive experiences.
+- Turning real-world problems into useful software.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with developers, designers, founders, and people with interesting ideas.
+
+Have a project in mind? Let's build something meaningful.
+
+📧 **Email:** [purnendranishad5@gmail.com](mailto:purnendranishad5@gmail.com)
+
+💼 **LinkedIn:** [Purnendra Kumar Nishad](https://www.linkedin.com/in/purnendra-kumar-nishad-b4b8743a6/)
+
+🌐 **Portfolio:** [codewithpurnendra.vercel.app](https://codewithpurnendra.vercel.app)
+
+🐙 **GitHub:** [CodeWithPurnendra](https://github.com/CodeWithPurnendra)
+
+---
 
 <div align="center">
 
-⭐ *If you like any of my projects, starring a repository means a lot.*
+**Thanks for stopping by!**
+
+*Keep creating. Keep experimenting. Keep building.*
+
+⭐ If you like my work, consider leaving a star on one of my repositories.
 
 </div>
