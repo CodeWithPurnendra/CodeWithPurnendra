@@ -114,10 +114,7 @@ A personal knowledge dashboard for organizing structured notes into collections 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=CodeWithPurnendra&show_icons=true&hide=rank&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=14B8A6&icon_color=14B8A6&text_color=C9D1D9)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithPurnendra&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=14B8A6&text_color=C9D1D9)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=CodeWithPurnendra&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6)
+<img src="https://streak-stats.demolab.com?user=CodeWithPurnendra&theme=tokyonight&hide_border=true&background=0D1117&ring=14B8A6&fire=14B8A6&currStreakLabel=14B8A6" alt="GitHub Streak" />
 
 </div>
 
